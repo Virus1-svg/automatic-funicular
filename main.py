@@ -1,7 +1,7 @@
 import os, io, json, zipfile, asyncio, traceback
 
 # Токен: сначала переменная окружения, потом значение ниже
-TOKEN = os.getenv("BOT_TOKEN", "9214572631:AAEgjSKYY2B0wW7OkB18SRbgeNyW9fij_k")
+TOKEN = os.getenv("BOT_TOKEN", "9214572631:AAEXnN95G5Ksj_IWFOUtNgvT62huMGO0cGM")
 
 DATA_DIR = os.getenv("DATA_DIR", "/app/data")
 
