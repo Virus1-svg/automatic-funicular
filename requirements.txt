@@ -3,3 +3,4 @@ docxtpl
 jinja2
 aiofiles
 openpyxl
+python-dotenv
